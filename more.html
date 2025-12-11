@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <title>Profile Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <style>
+        body { font-family: "Poppins", sans-serif; }
+        
+        /* Màu sắc tùy chỉnh */
+        .text-primary-pink { color: #D85A73; }
+        .bg-light-pink { background-color: #F6E6EB; }
+        .border-light-pink { border-color: #F6E6EB; }
+        
+        /* Hiệu ứng bóng đổ đặc biệt (Solid Shadow) cho Activities */
+        .shadow-card-activity {
+            box-shadow: 6px 6px 0px 0px #D85A73; /* Bóng màu hồng đậm */
+            transition: all 0.2s ease;
+        }
+        .shadow-card-activity:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0px 0px #D85A73;
+        }
+
+        /* Hiệu ứng bóng đổ đặc biệt (Soft Solid Shadow) cho Talks */
+        .shadow-card-talk {
+            box-shadow: 10px 10px 0px 0px #F6E6EB; /* Bóng màu hồng nhạt */
+            border: 1px solid #F6E6EB;
+        }
+
+        /* Hiệu ứng chuyển tab */
+        .tab-content {
+            animation: fadeIn 0.4s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-white min-h-screen flex flex-col items-center p-5">
+
+    <div class="fixed top-8 left-0 w-full z-50 flex justify-center">
+        <nav class="w-full max-w-7xl flex items-center justify-between bg-white rounded-3xl px-8 py-4 shadow-[0_10px_30px_rgba(0,0,0,0.05)]">
+            <ul class="hidden md:flex items-center space-x-8 text-base font-normal text-black">
+                <li><a class="hover:underline" href="index.html">Home</a></li>
+                <li><a class="hover:underline" href="experience.html">Experience</a></li>
+                <li><a class="hover:underline" href="project.html">Projects</a></li>
+                <li><a class="hover:underline" href="award.html">Honors & Awards</a></li>
+                <li><a class="hover:underline" href="education.html">Education</a></li>
+                <li><a class="hover:underline" href="more">More...</a></li>
+            </ul>
+            <div class="flex items-center space-x-4">
+<a class="bg-[#D85A73] text-white rounded-full px-6 py-2 text-base font-normal inline-block" href="https://linkedin.com/in/hiendo2k">
+          Contact me
+         </a>
+                    </div>
+        </nav>
+    </div>
+
+    <main class="mt-32 w-full max-w-7xl flex flex-col items-center">
+        
+        <section class="relative p-4 md:p-8 bg-white rounded-3xl max-w-7xl w-full mx-auto mb-20">
+            
+            <div class="flex flex-wrap justify-center items-center gap-4 mb-12">
+                <button onclick="openTab(event, 'mentoring')" id="defaultOpen" class="tab-btn px-6 py-2 rounded-full font-semibold transition-colors duration-200 bg-gray-100 text-gray-600">
+                    Mentoring
+                </button>
+                <button onclick="openTab(event, 'activities')" class="tab-btn px-6 py-2 rounded-full font-semibold transition-colors duration-200 bg-gray-100 text-gray-600">
+                    Extracurricular Activities
+                </button>
+                <button onclick="openTab(event, 'talks')" class="tab-btn px-6 py-2 rounded-full font-semibold transition-colors duration-200 bg-gray-100 text-gray-600">
+                    Talks
+                </button>
+            </div>
+
+            <div id="mentoring" class="tab-content hidden">
+                <div class="bg-white rounded-3xl shadow-[8px_10px_0px_#f9c1d9] p-8 border border-pink-100">
+                    <h2 class="text-2xl md:text-3xl font-bold text-center text-primary-pink">
+                        Mentor at Tay Thanh High School Science and Engineering research team
+                    </h2>
+                    <p class="text-center text-gray-600 mt-1">Ho Chi Minh City, Vietnam</p>
+
+                    <div class="flex justify-center mt-3">
+                        <span class="bg-light-pink text-primary-pink px-6 py-1 rounded-full text-sm font-medium">Jul 2019 - Jul 2023</span>
+                    </div>
+
+                    <p class="border border-pink-200 text-gray-700 rounded-2xl px-6 py-4 text-center mt-6 max-w-3xl mx-auto">
+                        I have experience mentoring students, guiding them to successfully launch their inaugural technology projects
+                        or secured admission at leading universities after working with me:
+                    </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+                        <div class="flex items-start space-x-3 p-4 border-l-4 border-primary-pink">
+                            <span class="bg-primary-pink text-white w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-user"></i></span>
+                            <div>
+                                <h3 class="text-primary-pink font-bold text-lg">Khoa Pham, Kiet Bui</h3>
+                                <p class="text-gray-700 text-sm">Undergraduate students at VNU-HCMUT</p>
+                                <p class="mt-1 text-sm"><span class="font-semibold">Fire Robot</span>
+                                <p class="mt-1 text-sm text-primary-pink font-medium">Second Prize at HCMSEF 2020.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3 p-4 border-l-4 border-primary-pink">
+                            <span class="bg-primary-pink text-white w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-user"></i></span>
+                            <div>
+                                <h3 class="text-primary-pink font-bold text-lg">Anh Nguyen</h3>
+                                <p class="text-gray-700 text-sm">Undergraduate student at UIT</p>
+                                <p class="mt-1 text-sm"><span class="font-semibold">Face-recognition Check-in</span>
+                                <p class="mt-1 text-sm text-primary-pink font-medium">Second Prize at HCMSEF 2021.</p>
+                            </div>
+                        </div>
+                         <div class="flex items-start space-x-3 p-4 border-l-4 border-primary-pink">
+                            <span class="bg-primary-pink text-white w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-user"></i></span>
+                            <div>
+                                <h3 class="text-primary-pink font-bold text-lg">Hy Nguyen, Bac Bui</h3>
+                                <p class="text-gray-700 text-sm">Undergraduate students at UIT</p>
+                                <p class="mt-1 text-sm"><span class="font-semibold">AutoMate History Grading</span> is an NLP-driven tool.</p>
+                                <p class="mt-1 text-sm text-primary-pink font-medium">Third Prize at HCMSEF 2022.</p>
+                            </div>
+                        </div>
+                         <div class="flex items-start space-x-3 p-4 border-l-4 border-primary-pink">
+                            <span class="bg-primary-pink text-white w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-user"></i></span>
+                            <div>
+                                <h3 class="text-primary-pink font-bold text-lg">Khanh Le</h3>
+                                <p class="text-gray-700 text-sm">Undergraduate student at UIT</p>
+                                <p class="mt-1 text-sm"><span class="font-semibold">Depression Detection For Student</span> 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="activities" class="tab-content hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-2">
+                    
+                    <div class="bg-white rounded-3xl p-6 relative shadow-card-activity border border-gray-100">
+                        <div class="flex justify-between items-start">
+                            <h3 class="text-lg font-bold text-gray-800 pr-12">Google Cloud Next Extended</h3>
+                            <span class="bg-[#E9CED5] text-[#C96B7B] px-3 py-1 rounded-full text-xs font-bold">2025</span>
+                        </div>
+                        <p class="mt-4 text-sm text-gray-700">
+                            <span class="text-primary-pink font-semibold">Facilitator</span> at Google Cloud Next Extended Ho Chi Minh 2025, GDG Cloud Ho Chi Minh City
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-6 relative shadow-card-activity border border-gray-100">
+                        <div class="flex justify-between items-start">
+                            <h3 class="text-lg font-bold text-gray-800 pr-12">Google Cloud DevFest</h3>
+                            <span class="bg-[#E9CED5] text-[#C96B7B] px-3 py-1 rounded-full text-xs font-bold">2024</span>
+                        </div>
+                        <p class="mt-4 text-sm text-gray-700">
+                            <span class="text-primary-pink font-semibold">Facilitator</span> at Google Cloud DevFest 2024, GDG Cloud Da Nang
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-6 relative shadow-card-activity border border-gray-100">
+                        <div class="flex justify-between items-start">
+                            <h3 class="text-lg font-bold text-gray-800 pr-12">GENAI Summit</h3>
+                            <span class="bg-[#E9CED5] text-[#C96B7B] px-3 py-1 rounded-full text-xs font-bold">2025</span>
+                        </div>
+                        <p class="mt-4 text-sm text-gray-700">
+                            <span class="text-primary-pink font-semibold">Event Collaborator</span> at GENAI Summit 2024 - Vietnam’s inaugural generative AI summit, New Turing Institute.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-6 relative shadow-card-activity border border-gray-100">
+                        <div class="flex justify-between items-start">
+                            <h3 class="text-lg font-bold text-gray-800 pr-12">Sudo Code</h3>
+                            <span class="bg-[#E9CED5] text-[#C96B7B] px-3 py-1 rounded-full text-xs font-bold">2023</span>
+                        </div>
+                        <p class="mt-4 text-sm text-gray-700">
+                            <span class="text-primary-pink font-semibold">Buddy</span> at Sudo Code 2023 - Women Techmakers, Google Developer Group HCMC - The mentorship program for women who have a passion for Front-end programming.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-6 relative shadow-card-activity border border-gray-100">
+                        <div class="flex justify-between items-start">
+                            <h3 class="text-lg font-bold text-gray-800 pr-12">Code Like A Girl VietNam</h3>
+                            <span class="bg-[#E9CED5] text-[#C96B7B] px-3 py-1 rounded-full text-xs font-bold">2023</span>
+                        </div>
+                        <p class="mt-4 text-sm text-gray-700">
+                            <span class="text-primary-pink font-semibold">Ambassador</span> at Code Like A Girl VietNam 2023, Young Makers Day 2017, Young Makers Camp 2017.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-6 relative shadow-card-activity border border-gray-100">
+                        <div class="flex justify-between items-start">
+                            <h3 class="text-lg font-bold text-gray-800 pr-12">Journalism team</h3>
+                            <span class="bg-[#E9CED5] text-[#C96B7B] px-3 py-1 rounded-full text-xs font-bold">2025</span>
+                        </div>
+                        <p class="mt-4 text-sm text-gray-700">
+                            <span class="text-primary-pink font-semibold">Leader</span> of the Journalism team at Admission University of Information Technology, VNU-HCM.
+                        </p>
+                    </div>
+
+                     <div class="bg-white rounded-3xl p-6 relative shadow-card-activity border border-gray-100">
+                        <div class="flex justify-between items-start">
+                            <h3 class="text-lg font-bold text-gray-800 pr-12">Technology Leaders Club.</h3>
+                        </div>
+                        <p class="mt-4 text-sm text-gray-700">
+                            <span class="font-bold">Member</span> at University of Information Technology Leaders Club.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl p-6 relative shadow-card-activity border border-gray-100">
+                        <div class="flex justify-between items-start">
+                            <h3 class="text-lg font-bold text-gray-800 pr-12">Arduino Day</h3>
+                            <span class="bg-[#E9CED5] text-[#C96B7B] px-3 py-1 rounded-full text-xs font-bold">2017 - 2025</span>
+                        </div>
+                        <p class="mt-4 text-sm text-gray-700">
+                            Organizer of a full-day tech event named Arduino Day yearly (2017, 2018, 2023, 2024, 2025) that attracts several hundred people.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div id="talks" class="tab-content hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-2 max-w-5xl mx-auto">
+                    
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-card-talk flex flex-col h-full">
+                        <div class="relative w-full h-56 bg-gray-200">
+                            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b955?q=80&w=1000&auto=format&fit=crop" alt="Camp Connect 2025" class="w-full h-full object-cover">
+                            <span class="absolute top-4 right-4 bg-[#E9CED5] text-[#C96B7B] px-4 py-1 rounded-full text-xs font-bold shadow-sm">2025</span>
+                        </div>
+                        
+                        <div class="p-6 flex-grow">
+                            <h3 class="text-primary-pink font-bold text-lg leading-snug mb-3">
+                                Roles and Career Paths in IT field at Camp Connect2025, Pacific Links Foundation
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                I guide students in their journey towards self-discovery and aid their pursuit in exploring careers.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-card-talk flex flex-col h-full">
+                        <div class="relative w-full h-56 bg-gray-200">
+                            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=1000&auto=format&fit=crop" alt="AI Hero Talk" class="w-full h-full object-cover">
+                            <span class="absolute top-4 right-4 bg-[#E9CED5] text-[#C96B7B] px-4 py-1 rounded-full text-xs font-bold shadow-sm">2025</span>
+                        </div>
+                        
+                        <div class="p-6 flex-grow">
+                            <h3 class="text-primary-pink font-bold text-lg leading-snug mb-3">
+                                AI Hero: Engineer & Scientist “Journey to the Future” at Camp Connect2025, Pacific Links Foundation
+                            </h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                I help students explore new AI trends, its applications and opportunities.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="mt-20 px-4">
+                 <p class="bg-[#F6E6EB] text-gray-700 rounded-2xl px-6 py-6 text-center text-sm mx-auto max-w-3xl leading-relaxed">
+                    I am always open to connecting with aspiring students. If you're passionate about technology, studying, project development, or need advice, feel free to reach out to me at <span class="font-bold text-primary-pink">[hiendo28k@gmail.com]</span>.
+                </p>
+            </div>
+
+        </section>
+    </main>
+
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            
+            // 1. Ẩn tất cả tab content
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.add("hidden");
+            }
+            
+            // 2. Reset style nút bấm về màu xám
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("bg-pink-200", "text-pink-700", "shadow-sm");
+                tablinks[i].classList.add("bg-gray-100", "text-gray-600");
+            }
+            
+            // 3. Hiện tab được chọn và đổi màu nút sang hồng
+            document.getElementById(tabName).classList.remove("hidden");
+            evt.currentTarget.classList.remove("bg-gray-100", "text-gray-600");
+            evt.currentTarget.classList.add("bg-pink-200", "text-pink-700", "shadow-sm");
+        }
+
+        // Tự động mở tab đầu tiên khi tải trang (Hoặc tab Talks nếu muốn xem trước)
+        // document.getElementById("defaultOpen").click();
+        
+        // Mở tab 'Talks' theo yêu cầu (để bạn xem kết quả ngay)
+        document.addEventListener("DOMContentLoaded", function() {
+             // Kích hoạt tab Talks mặc định để bạn kiểm tra
+             const talksBtn = document.querySelector("button[onclick=\"openTab(event, 'talks')\"]");
+             if(talksBtn) talksBtn.click();
+        });
+    </script>
+
+</body>
+</html>

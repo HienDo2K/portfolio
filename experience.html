@@ -1,0 +1,218 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Profile Page
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: "Poppins", sans-serif;
+    }
+  </style>
+ </head>
+ <body class="bg-white min-h-screen flex flex-col items-center p-5">
+  <!-- Navigation -->
+   <div class="fixed top-8 left-0 w-full z-50 flex justify-center">
+       
+       <nav class="w-full max-w-7xl flex items-center justify-between bg-white rounded-3xl px-8 py-4 shadow-[0_10px_30px_rgba(0,0,0,0.05)]">
+         
+        <ul class="flex items-center space-x-8 text-base font-normal text-black">
+         <li>
+          <a class="hover:underline" href="index.html">
+           Home
+          </a>
+         </li>
+         <li>
+          <a class="bg-[#E9CED5] text-[#C96B7B] rounded-full px-5 py-2 inline-block" href="#">
+           Experience
+          </a>
+         </li>
+         <li>
+          <a class="hover:underline" href="project.html">
+           Projects
+          </a>
+         </li>
+         <li>
+          <a class="hover:underline" href="award.html">
+           Honors &amp; Awards
+          </a>
+         </li>
+         <li>
+          <a class="hover:underline" href="education.html">
+           Education
+          </a>
+         </li>
+         <li>
+          <a class="hover:underline" href="more.html">
+           More...
+          </a>
+         </li>
+        </ul>
+        <div class="flex items-center space-x-4">
+        <a class="bg-[#D85A73] text-white rounded-full px-6 py-2 text-base font-normal inline-block" href="https://linkedin.com/in/hiendo2k">
+          Contact me
+         </a>
+        </div>
+       </nav>
+   </div>
+  <!-- Main content container -->
+  <main class="mt-32 w-full max-w-7xl bg-gray-100 rounded-3xl shadow-[0_10px_30px_rgba(216,90,115,0.3)] p-8 flex flex-col md:flex-row md:space-x-10">
+   <!-- Left side -->
+<aside class="flex flex-col items-center md:items-start w-80 flex-shrink-0 space-y-8">
+      <div class="relative">
+          <div class="absolute -top-10 -left-10 w-40 h-40 bg-[#E9CED5] rounded-full z-0"></div>
+          <div class="relative bg-white shadow-[10px_12px_0px_#e9b6c1] rounded-3xl p-6 z-10">
+            <h2 class="text-xl font-bold">My Experience</h2>
+            <p class="text-gray-600 mt-2">
+              For me, it’s more than testing.<br>
+              It’s about turning uncertainty into confidence.
+            </p>
+          </div>
+      </div>
+
+      <div class="bg-white shadow-[10px_12px_0px_#e9b6c1] rounded-3xl p-6">
+        <span class="bg-pink-600 text-white text-s px-4 py-1 rounded-full">My Expertise</span>
+        <h2 class="text-lg mt-4">Project Management & Collaboration</h2>
+        <ul class="list-disc list-inside mt-1 space-y-1 text-gray-700 ml-3">
+          <li>Bug Tracking</li>
+          <li>Root Cause</li>
+          <li>Team Collaboration</li>
+          <li>Progress Reports</li>
+          <li>Requirements Analysis</li>
+        </ul>
+
+        <h2 class="text-lg mt-4">Testing Methodologies</h2>
+        <ul class="list-disc list-inside mt-1 space-y-1 text-gray-700 ml-3">
+          <li>Manual Testing</li>
+          <li>Automated Testing</li>
+          <li>Test Cases</li>
+          <li>Test Scripts</li>
+          <li>Test Plans</li>
+        </ul>
+      </div>
+    </aside>
+
+
+    <div class="bg-white shadow-[10px_12px_0px_#e9b6c1] rounded-3xl p-6">
+      <!-- Hàng đầu tiên: Title + Date -->
+      <div class="flex justify-between items-center">
+        <div>
+          <span class="bg-pink-500 text-white px-3 py-1 rounded-full text-sm font-medium">🔗 My Journey</span>
+          <!-- <h2 class="text-2xl font-bold text-pink-600 mt-2">QC Software Engineer</h2>
+          <p class="text-gray-600" id="id2">International Clinics - A Member of <span class="underline">Singapore Medical Group</span></p> -->
+          <a href="#id2" class="block mt-2">
+            <h2 class="text-2xl font-bold text-pink-600">
+              QC Software Engineer
+            </h2>
+          </a>
+
+          <p class="text-gray-600">
+            <a href="#id2" class="inline">
+              International Clinics – A Member of
+            </a>
+            <a href="https://smg.sg/" class="inline underline">Singapore Medical Group</a>
+          </p>
+        </div>
+        
+        <!-- Ô ngày tháng -->
+        <span class="bg-pink-200 text-gray-700 px-4 py-1 rounded-full text-sm font-semibold ml-30">
+          Jan 2025 - Present
+        </span>
+      </div>
+
+      <!-- Nội dung mô tả -->
+      <ul class="list-disc list-inside text-gray-700 mt-4 space-y-2">
+        <li>Designed, developed, and executed manual and automated test scripts using JavaScript and relevant frameworks, maximizing test coverage and ensuring adherence to quality standards.</li>
+        <li>Create detailed test plans, test cases, and test scripts that effectively cover all aspects of the software, including edge cases and user scenarios</li>
+        <li>Built and maintained a robust test automation framework, selecting and optimizing appropriate tools for various project needs, including major projects, maintenance releases, and emergency patches. Adapted and updated the framework for library upgrades.</li>
+        <li>Collaborated closely with cross-functional teams (developers, product managers) to analyze project requirements and user expectations, creating comprehensive test plans, cases, and scripts, including edge cases and user scenarios.</li>
+        <li>Efficiently identified, reported, tracked, and resolved defects using designated tools, working closely with developers to ensure timely resolution.</li>
+        <li>Proactively participated in team meetings to discuss project progress, potential issues, and QA/QC process improvements.</li>
+      </ul>
+      
+
+<!-- 
+      Designed, developed, and executed manual and automated test scripts using JavaScript and relevant frameworks, maximizing test coverage and ensuring adherence to quality standards.
+Create detailed test plans, test cases, and test scripts that effectively cover all aspects of the software, including edge cases and user scenarios
+Built and maintained a robust test automation framework, selecting and optimizing appropriate tools for various project needs, including major projects, maintenance releases, and emergency patches. Adapted and updated the framework for library upgrades.
+Collaborated closely with cross-functional teams (developers, product managers) to analyze project requirements and user expectations, creating comprehensive test plans, cases, and scripts, including edge cases and user scenarios.
+Efficiently identified, reported, tracked, and resolved defects using designated tools, working closely with developers to ensure timely resolution.
+Proactively participated in team meetings to discuss project progress, potential issues, and QA/QC process improvements. -->
+      <!-- <div class="mt-4">
+        <div class="w-24 h-1 bg-pink-400 rounded-full"></div>
+      </div> -->
+
+      <div class="mt-6">
+        <div class="w-80 h-[2px] bg-pink-300 rounded-full"></div>
+      </div>
+
+
+      <!-- Hàng đầu tiên: Title + Date -->
+      <div class="flex justify-between items-center mt-2">
+        <div>
+          <h2 class="text-2xl font-bold text-pink-600 mt-2">Software Quality Control Intern</h2>
+          <p class="text-gray-600" id="id2">International Clinics - A Member of <span class="underline">Singapore Medical Group</span></p>
+        </div>
+        
+        <!-- Ô ngày tháng -->
+        <span class="bg-pink-200 text-gray-700 px-4 py-1 rounded-full text-sm font-semibold ml-40">
+          Oct 2024 - Dec 2024
+        </span>
+      </div>
+
+      <!-- Nội dung mô tả -->
+      <ul class="list-disc list-inside text-gray-700 mt-4 space-y-2">
+        <li>Designed, developed, and executed manual and automated test scripts using JavaScript and relevant frameworks, maximizing test coverage and ensuring adherence to quality standards.</li>
+        <li>Create detailed test plans, test cases, and test scripts that effectively cover all aspects of the software, including edge cases and user scenarios</li>
+        <li>Built and maintained a robust test automation framework, selecting and optimizing appropriate tools for various project needs, including major projects, maintenance releases, and emergency patches. Adapted and updated the framework for library upgrades.</li>
+        <li>Collaborated closely with cross-functional teams (developers, product managers) to analyze project requirements and user expectations, creating comprehensive test plans, cases, and scripts, including edge cases and user scenarios.</li>
+        <li>Efficiently identified, reported, tracked, and resolved defects using designated tools, working closely with developers to ensure timely resolution.</li>
+        <li>Proactively participated in team meetings to discuss project progress, potential issues, and QA/QC process improvements.</li>
+      </ul>
+
+<div class="mt-6">
+        <div class="w-80 h-[2px] bg-pink-300 rounded-full"></div>
+      </div>
+
+      <div class="flex justify-between items-center mt-2">
+        <div>
+          <h2 class="text-2xl font-bold text-pink-600 mt-2">Software Testing Engineer Intern</h2>
+          <p class="text-gray-600" id="id2">KMS Technologies</p>
+        </div>
+        
+        <!-- Ô ngày tháng -->
+        <span class="bg-pink-200 text-gray-700 px-4 py-1 rounded-full text-sm font-semibold ml-40">
+          Sep 2022 - Sep 2022
+        </span>
+      </div>
+
+      <!-- Nội dung mô tả -->
+      <ul class="list-disc list-inside text-gray-700 mt-4 space-y-2">
+        <li>Completed training courses related to Software Testing.</li>
+        <li>Researched and applied various testing techniques and tools in the testing field.</li>
+        <li>Collaborated closely with the team and test lead.</li>
+        <li>Perform other tasks assigned by superior.</li>
+        </ul>
+      <!-- <div class="mt-4">
+        <div class="w-24 h-1 bg-pink-400 rounded-full"></div>
+      </div> -->
+
+      <div class="mt-6">
+        <div class="w-80 h-[2px] bg-pink-300 rounded-full"></div>
+      </div>
+
+
+    </div>
+
+    
+
+
+
+  </main>
+ </body>
+</html>
